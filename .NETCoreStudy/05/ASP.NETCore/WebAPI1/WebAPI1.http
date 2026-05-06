@@ -1,0 +1,25 @@
+@WebAPI1_HostAddress = http://localhost:5030
+
+GET {{WebAPI1_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+
+GET {{WebAPI1_HostAddress}}/api/test/
+Accept: application/json
+###
+
+Post {{WebAPI1_HostAddress}}/api/test/
+Accept: application/json
+
+Content-Type: application/json
+
+{
+  "title": "我的第一篇笔记",
+  "content": "这是笔记的正文内容，正在学习C# WebAPI。"
+}
+###
+GET https://www.bing.com
+
+###

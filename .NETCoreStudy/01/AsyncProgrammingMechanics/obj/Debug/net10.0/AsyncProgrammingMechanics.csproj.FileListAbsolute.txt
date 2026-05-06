@@ -1,0 +1,14 @@
+E:\C#+\LearningRecord\.NETCoreStudy\Day01\AsyncProgrammingMechanics\bin\Debug\net10.0\AsyncProgrammingMechanics.exe
+E:\C#+\LearningRecord\.NETCoreStudy\Day01\AsyncProgrammingMechanics\bin\Debug\net10.0\AsyncProgrammingMechanics.deps.json
+E:\C#+\LearningRecord\.NETCoreStudy\Day01\AsyncProgrammingMechanics\bin\Debug\net10.0\AsyncProgrammingMechanics.runtimeconfig.json
+E:\C#+\LearningRecord\.NETCoreStudy\Day01\AsyncProgrammingMechanics\bin\Debug\net10.0\AsyncProgrammingMechanics.dll
+E:\C#+\LearningRecord\.NETCoreStudy\Day01\AsyncProgrammingMechanics\bin\Debug\net10.0\AsyncProgrammingMechanics.pdb
+E:\C#+\LearningRecord\.NETCoreStudy\Day01\AsyncProgrammingMechanics\obj\Debug\net10.0\AsyncProgrammingMechanics.GeneratedMSBuildEditorConfig.editorconfig
+E:\C#+\LearningRecord\.NETCoreStudy\Day01\AsyncProgrammingMechanics\obj\Debug\net10.0\AsyncProgrammingMechanics.AssemblyInfoInputs.cache
+E:\C#+\LearningRecord\.NETCoreStudy\Day01\AsyncProgrammingMechanics\obj\Debug\net10.0\AsyncProgrammingMechanics.AssemblyInfo.cs
+E:\C#+\LearningRecord\.NETCoreStudy\Day01\AsyncProgrammingMechanics\obj\Debug\net10.0\AsyncProgrammingMechanics.csproj.CoreCompileInputs.cache
+E:\C#+\LearningRecord\.NETCoreStudy\Day01\AsyncProgrammingMechanics\obj\Debug\net10.0\AsyncProgrammingMechanics.dll
+E:\C#+\LearningRecord\.NETCoreStudy\Day01\AsyncProgrammingMechanics\obj\Debug\net10.0\refint\AsyncProgrammingMechanics.dll
+E:\C#+\LearningRecord\.NETCoreStudy\Day01\AsyncProgrammingMechanics\obj\Debug\net10.0\AsyncProgrammingMechanics.pdb
+E:\C#+\LearningRecord\.NETCoreStudy\Day01\AsyncProgrammingMechanics\obj\Debug\net10.0\AsyncProgrammingMechanics.genruntimeconfig.cache
+E:\C#+\LearningRecord\.NETCoreStudy\Day01\AsyncProgrammingMechanics\obj\Debug\net10.0\ref\AsyncProgrammingMechanics.dll

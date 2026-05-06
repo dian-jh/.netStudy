@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "VNKbBJe71yo=",
+  "success": true,
+  "projectFilePath": "E:\\C#+\\LearningRecord\\.NETCoreStudy\\05\\ASP.NETCore\\ConsumerTest1\\ConsumerTest1.csproj",
+  "expectedPackageFiles": [
+    "D:\\AppData\\Developer\\NuGet\\rabbitmq.client\\7.2.1\\rabbitmq.client.7.2.1.nupkg.sha512",
+    "D:\\AppData\\Developer\\NuGet\\system.threading.ratelimiting\\8.0.0\\system.threading.ratelimiting.8.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

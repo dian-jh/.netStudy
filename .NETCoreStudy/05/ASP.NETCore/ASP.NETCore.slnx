@@ -1,0 +1,21 @@
+<Solution>
+  <Folder Name="/RabbitMQ/" />
+  <Folder Name="/RabbitMQ/1.HelloWord/">
+    <Project Path="ConsumerTest1/ConsumerTest1.csproj" Id="a3ce6ee2-ef54-4422-8801-07fd4f72d390" />
+    <Project Path="SenderTest1/SenderTest1.csproj" Id="d46ab0a4-0dd0-4345-a62e-ef223f74aaff" />
+  </Folder>
+  <Folder Name="/RabbitMQ/2.WorkQueues/">
+    <Project Path="ConsumerTest2/ConsumerTest2.csproj" Id="290533a0-e91e-4602-96d8-fccc123bdfbd" />
+    <Project Path="SenderTest2/SenderTest2.csproj" Id="6a933d6e-9ffa-45e2-b48e-b9e4f3286c3e" />
+  </Folder>
+  <Folder Name="/RabbitMQ/3.PublicAndSubscribe/">
+    <Project Path="EmitLog/EmitLog.csproj" Id="d314cff6-ab5a-41c6-a010-308dbdeb34d5" />
+    <Project Path="ReceiveLogs/ReceiveLogs.csproj" Id="20cb0c43-4862-4982-b8b0-6eb4fdb4fdca" />
+  </Folder>
+  <Project Path="ASP.NETCore1/ASP.NETCore1.csproj" />
+  <Project Path="c#Study/c#Study.csproj" Id="f814a0de-face-4e89-ac86-587e535b6d2a" />
+  <Project Path="MarkDownMiddleware/MarkDownMiddleware.csproj" Id="209fc136-f12f-4ddd-ad43-1f28e295df26" />
+  <Project Path="MiddleWire1/MiddleWire1.csproj" Id="0965938e-fb4a-4e29-b41c-0fa17dbd7605" />
+  <Project Path="WebAPI1/WebAPI1.csproj" Id="4737ae73-977e-4c45-b21e-01f655b2068e" />
+  <Project Path="webAPI2/webAPI2.csproj" Id="579b619d-088b-409c-ad9e-e32044b5a233" />
+</Solution>

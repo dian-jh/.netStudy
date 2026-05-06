@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\C#\u002B\\LearningRecord\\.NETCoreStudy\\Day04\\EFCoreStuty\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2AEA02A7-29CB-B5BB-3528-9D6561DAD435}|EFCoreStuty.csproj|e:\\c#\u002B\\learningrecord\\.netcorestudy\\day04\\efcorestuty\\bookconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AEA02A7-29CB-B5BB-3528-9D6561DAD435}|EFCoreStuty.csproj|solutionrelative:bookconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AEA02A7-29CB-B5BB-3528-9D6561DAD435}|EFCoreStuty.csproj|e:\\c#\u002B\\learningrecord\\.netcorestudy\\day04\\efcorestuty\\personconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AEA02A7-29CB-B5BB-3528-9D6561DAD435}|EFCoreStuty.csproj|solutionrelative:personconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AEA02A7-29CB-B5BB-3528-9D6561DAD435}|EFCoreStuty.csproj|e:\\c#\u002B\\learningrecord\\.netcorestudy\\day04\\efcorestuty\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AEA02A7-29CB-B5BB-3528-9D6561DAD435}|EFCoreStuty.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AEA02A7-29CB-B5BB-3528-9D6561DAD435}|EFCoreStuty.csproj|e:\\c#\u002B\\learningrecord\\.netcorestudy\\day04\\efcorestuty\\cat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AEA02A7-29CB-B5BB-3528-9D6561DAD435}|EFCoreStuty.csproj|solutionrelative:cat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AEA02A7-29CB-B5BB-3528-9D6561DAD435}|EFCoreStuty.csproj|e:\\c#\u002B\\learningrecord\\.netcorestudy\\day04\\efcorestuty\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AEA02A7-29CB-B5BB-3528-9D6561DAD435}|EFCoreStuty.csproj|solutionrelative:book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AEA02A7-29CB-B5BB-3528-9D6561DAD435}|EFCoreStuty.csproj|e:\\c#\u002B\\learningrecord\\.netcorestudy\\day04\\efcorestuty\\migrations\\20260228073729_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AEA02A7-29CB-B5BB-3528-9D6561DAD435}|EFCoreStuty.csproj|solutionrelative:migrations\\20260228073729_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AEA02A7-29CB-B5BB-3528-9D6561DAD435}|EFCoreStuty.csproj|e:\\c#\u002B\\learningrecord\\.netcorestudy\\day04\\efcorestuty\\migrations\\mydbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AEA02A7-29CB-B5BB-3528-9D6561DAD435}|EFCoreStuty.csproj|solutionrelative:migrations\\mydbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AEA02A7-29CB-B5BB-3528-9D6561DAD435}|EFCoreStuty.csproj|e:\\c#\u002B\\learningrecord\\.netcorestudy\\day04\\efcorestuty\\migrations\\20260228074502_addbirth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AEA02A7-29CB-B5BB-3528-9D6561DAD435}|EFCoreStuty.csproj|solutionrelative:migrations\\20260228074502_addbirth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AEA02A7-29CB-B5BB-3528-9D6561DAD435}|EFCoreStuty.csproj|e:\\c#\u002B\\learningrecord\\.netcorestudy\\day04\\efcorestuty\\migrations\\20260228085131_add_cat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AEA02A7-29CB-B5BB-3528-9D6561DAD435}|EFCoreStuty.csproj|solutionrelative:migrations\\20260228085131_add_cat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 399,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PersonConfig.cs",
+              "DocumentMoniker": "E:\\C#\u002B\\LearningRecord\\.NETCoreStudy\\Day04\\EFCoreStuty\\PersonConfig.cs",
+              "RelativeDocumentMoniker": "PersonConfig.cs",
+              "ToolTip": "E:\\C#\u002B\\LearningRecord\\.NETCoreStudy\\Day04\\EFCoreStuty\\PersonConfig.cs",
+              "RelativeToolTip": "PersonConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T08:26:05.423Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BookConfig.cs",
+              "DocumentMoniker": "E:\\C#\u002B\\LearningRecord\\.NETCoreStudy\\Day04\\EFCoreStuty\\BookConfig.cs",
+              "RelativeDocumentMoniker": "BookConfig.cs",
+              "ToolTip": "E:\\C#\u002B\\LearningRecord\\.NETCoreStudy\\Day04\\EFCoreStuty\\BookConfig.cs",
+              "RelativeToolTip": "BookConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T06:16:37.269Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Cat.cs",
+              "DocumentMoniker": "E:\\C#\u002B\\LearningRecord\\.NETCoreStudy\\Day04\\EFCoreStuty\\Cat.cs",
+              "RelativeDocumentMoniker": "Cat.cs",
+              "ToolTip": "E:\\C#\u002B\\LearningRecord\\.NETCoreStudy\\Day04\\EFCoreStuty\\Cat.cs",
+              "RelativeToolTip": "Cat.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T06:10:24.889Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Book.cs",
+              "DocumentMoniker": "E:\\C#\u002B\\LearningRecord\\.NETCoreStudy\\Day04\\EFCoreStuty\\Book.cs",
+              "RelativeDocumentMoniker": "Book.cs",
+              "ToolTip": "E:\\C#\u002B\\LearningRecord\\.NETCoreStudy\\Day04\\EFCoreStuty\\Book.cs",
+              "RelativeToolTip": "Book.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T06:10:15.343Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\C#\u002B\\LearningRecord\\.NETCoreStudy\\Day04\\EFCoreStuty\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "E:\\C#\u002B\\LearningRecord\\.NETCoreStudy\\Day04\\EFCoreStuty\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T05:16:55.036Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MyDbContextModelSnapshot.cs",
+              "DocumentMoniker": "E:\\C#\u002B\\LearningRecord\\.NETCoreStudy\\Day04\\EFCoreStuty\\Migrations\\MyDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "Migrations\\MyDbContextModelSnapshot.cs",
+              "ToolTip": "E:\\C#\u002B\\LearningRecord\\.NETCoreStudy\\Day04\\EFCoreStuty\\Migrations\\MyDbContextModelSnapshot.cs",
+              "RelativeToolTip": "Migrations\\MyDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA8AAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T04:40:51.12Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "20260228074502_AddBirth.cs",
+              "DocumentMoniker": "E:\\C#\u002B\\LearningRecord\\.NETCoreStudy\\Day04\\EFCoreStuty\\Migrations\\20260228074502_AddBirth.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260228074502_AddBirth.cs",
+              "ToolTip": "E:\\C#\u002B\\LearningRecord\\.NETCoreStudy\\Day04\\EFCoreStuty\\Migrations\\20260228074502_AddBirth.cs",
+              "RelativeToolTip": "Migrations\\20260228074502_AddBirth.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T04:14:58.875Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20260228085131_Add_Cat.cs",
+              "DocumentMoniker": "E:\\C#\u002B\\LearningRecord\\.NETCoreStudy\\Day04\\EFCoreStuty\\Migrations\\20260228085131_Add_Cat.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260228085131_Add_Cat.cs",
+              "ToolTip": "E:\\C#\u002B\\LearningRecord\\.NETCoreStudy\\Day04\\EFCoreStuty\\Migrations\\20260228085131_Add_Cat.cs",
+              "RelativeToolTip": "Migrations\\20260228085131_Add_Cat.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T04:14:52.178Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "20260228073729_Init.cs",
+              "DocumentMoniker": "E:\\C#\u002B\\LearningRecord\\.NETCoreStudy\\Day04\\EFCoreStuty\\Migrations\\20260228073729_Init.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260228073729_Init.cs",
+              "ToolTip": "E:\\C#\u002B\\LearningRecord\\.NETCoreStudy\\Day04\\EFCoreStuty\\Migrations\\20260228073729_Init.cs",
+              "RelativeToolTip": "Migrations\\20260228073729_Init.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAhwDIAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T04:14:10.402Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

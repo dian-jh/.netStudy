@@ -1,0 +1,15 @@
+E:\C#+\LearningRecord\EventBus\EventBus\EventBusRabbitMQ\obj\Debug\net10.0\EventBusRabbitMQ.csproj.AssemblyReference.cache
+E:\C#+\LearningRecord\EventBus\EventBus\EventBusRabbitMQ\obj\Debug\net10.0\EventBusRabbitMQ.GeneratedMSBuildEditorConfig.editorconfig
+E:\C#+\LearningRecord\EventBus\EventBus\EventBusRabbitMQ\obj\Debug\net10.0\EventBusRabbitMQ.AssemblyInfoInputs.cache
+E:\C#+\LearningRecord\EventBus\EventBus\EventBusRabbitMQ\obj\Debug\net10.0\EventBusRabbitMQ.AssemblyInfo.cs
+E:\C#+\LearningRecord\EventBus\EventBus\EventBusRabbitMQ\obj\Debug\net10.0\EventBusRabbitMQ.csproj.CoreCompileInputs.cache
+E:\C#+\LearningRecord\EventBus\EventBus\EventBusRabbitMQ\bin\Debug\net10.0\EventBusRabbitMQ.deps.json
+E:\C#+\LearningRecord\EventBus\EventBus\EventBusRabbitMQ\bin\Debug\net10.0\EventBusRabbitMQ.dll
+E:\C#+\LearningRecord\EventBus\EventBus\EventBusRabbitMQ\bin\Debug\net10.0\EventBusRabbitMQ.pdb
+E:\C#+\LearningRecord\EventBus\EventBus\EventBusRabbitMQ\bin\Debug\net10.0\EventBus.dll
+E:\C#+\LearningRecord\EventBus\EventBus\EventBusRabbitMQ\bin\Debug\net10.0\EventBus.pdb
+E:\C#+\LearningRecord\EventBus\EventBus\EventBusRabbitMQ\obj\Debug\net10.0\EventBus.420B731B.Up2Date
+E:\C#+\LearningRecord\EventBus\EventBus\EventBusRabbitMQ\obj\Debug\net10.0\EventBusRabbitMQ.dll
+E:\C#+\LearningRecord\EventBus\EventBus\EventBusRabbitMQ\obj\Debug\net10.0\refint\EventBusRabbitMQ.dll
+E:\C#+\LearningRecord\EventBus\EventBus\EventBusRabbitMQ\obj\Debug\net10.0\EventBusRabbitMQ.pdb
+E:\C#+\LearningRecord\EventBus\EventBus\EventBusRabbitMQ\obj\Debug\net10.0\ref\EventBusRabbitMQ.dll

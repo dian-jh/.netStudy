@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "ekszAgayUCQ=",
+  "success": true,
+  "projectFilePath": "E:\\C#+\\LearningRecord\\EventBus\\EventBus\\EventBus\\EventBus.csproj",
+  "expectedPackageFiles": [
+    "D:\\AppData\\Developer\\NuGet\\microsoft.extensions.dependencyinjection.abstractions\\10.0.5\\microsoft.extensions.dependencyinjection.abstractions.10.0.5.nupkg.sha512",
+    "D:\\AppData\\Developer\\NuGet\\microsoft.extensions.options\\10.0.5\\microsoft.extensions.options.10.0.5.nupkg.sha512",
+    "D:\\AppData\\Developer\\NuGet\\microsoft.extensions.primitives\\10.0.5\\microsoft.extensions.primitives.10.0.5.nupkg.sha512"
+  ],
+  "logs": []
+}

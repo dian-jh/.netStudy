@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "f5mexVPFstY=",
+  "success": true,
+  "projectFilePath": "E:\\C#+\\LearningRecord\\.NETCoreStudy\\Day3\\DIStudy\\DIStudy.csproj",
+  "expectedPackageFiles": [
+    "D:\\AppData\\Developer\\NuGet\\microsoft.extensions.dependencyinjection\\10.0.2\\microsoft.extensions.dependencyinjection.10.0.2.nupkg.sha512",
+    "D:\\AppData\\Developer\\NuGet\\microsoft.extensions.dependencyinjection.abstractions\\10.0.2\\microsoft.extensions.dependencyinjection.abstractions.10.0.2.nupkg.sha512"
+  ],
+  "logs": []
+}

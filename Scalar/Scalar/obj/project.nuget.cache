@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "Er3qhP1JRqI=",
+  "success": true,
+  "projectFilePath": "E:\\CSharp\\LearningRecord\\Scalar\\Scalar\\Scalar.csproj",
+  "expectedPackageFiles": [
+    "D:\\AppData\\Developer\\NuGet\\microsoft.aspnetcore.openapi\\10.0.5\\microsoft.aspnetcore.openapi.10.0.5.nupkg.sha512",
+    "D:\\AppData\\Developer\\NuGet\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512",
+    "D:\\AppData\\Developer\\NuGet\\scalar.aspnetcore\\2.13.17\\scalar.aspnetcore.2.13.17.nupkg.sha512"
+  ],
+  "logs": []
+}

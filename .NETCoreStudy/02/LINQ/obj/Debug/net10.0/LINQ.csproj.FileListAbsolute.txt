@@ -1,0 +1,14 @@
+E:\C#+\LearningRecord\.NETCoreStudy\Day02\LINQ\bin\Debug\net10.0\LINQ.exe
+E:\C#+\LearningRecord\.NETCoreStudy\Day02\LINQ\bin\Debug\net10.0\LINQ.deps.json
+E:\C#+\LearningRecord\.NETCoreStudy\Day02\LINQ\bin\Debug\net10.0\LINQ.runtimeconfig.json
+E:\C#+\LearningRecord\.NETCoreStudy\Day02\LINQ\bin\Debug\net10.0\LINQ.dll
+E:\C#+\LearningRecord\.NETCoreStudy\Day02\LINQ\bin\Debug\net10.0\LINQ.pdb
+E:\C#+\LearningRecord\.NETCoreStudy\Day02\LINQ\obj\Debug\net10.0\LINQ.GeneratedMSBuildEditorConfig.editorconfig
+E:\C#+\LearningRecord\.NETCoreStudy\Day02\LINQ\obj\Debug\net10.0\LINQ.AssemblyInfoInputs.cache
+E:\C#+\LearningRecord\.NETCoreStudy\Day02\LINQ\obj\Debug\net10.0\LINQ.AssemblyInfo.cs
+E:\C#+\LearningRecord\.NETCoreStudy\Day02\LINQ\obj\Debug\net10.0\LINQ.csproj.CoreCompileInputs.cache
+E:\C#+\LearningRecord\.NETCoreStudy\Day02\LINQ\obj\Debug\net10.0\LINQ.dll
+E:\C#+\LearningRecord\.NETCoreStudy\Day02\LINQ\obj\Debug\net10.0\refint\LINQ.dll
+E:\C#+\LearningRecord\.NETCoreStudy\Day02\LINQ\obj\Debug\net10.0\LINQ.pdb
+E:\C#+\LearningRecord\.NETCoreStudy\Day02\LINQ\obj\Debug\net10.0\LINQ.genruntimeconfig.cache
+E:\C#+\LearningRecord\.NETCoreStudy\Day02\LINQ\obj\Debug\net10.0\ref\LINQ.dll

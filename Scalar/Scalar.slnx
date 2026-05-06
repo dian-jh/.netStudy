@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Scalar/Scalar.csproj" />
+  <Project Path="Test.API/Test.API.csproj" Id="78aa3b6e-4594-49a7-af16-354ee901413a" />
+</Solution>

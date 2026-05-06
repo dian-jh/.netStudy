@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "zBDuy/wm168=",
+  "success": true,
+  "projectFilePath": "E:\\C#+\\LearningRecord\\.NETCoreStudy\\05\\ASP.NETCore\\MarkDownMiddleware\\MarkDownMiddleware.csproj",
+  "expectedPackageFiles": [
+    "D:\\AppData\\Developer\\NuGet\\markdownsharp\\2.0.5\\markdownsharp.2.0.5.nupkg.sha512",
+    "D:\\AppData\\Developer\\NuGet\\system.configuration.configurationmanager\\4.5.0\\system.configuration.configurationmanager.4.5.0.nupkg.sha512",
+    "D:\\AppData\\Developer\\NuGet\\system.security.cryptography.protecteddata\\4.5.0\\system.security.cryptography.protecteddata.4.5.0.nupkg.sha512",
+    "D:\\AppData\\Developer\\NuGet\\system.security.permissions\\4.5.0\\system.security.permissions.4.5.0.nupkg.sha512",
+    "D:\\AppData\\Developer\\NuGet\\ude.netstandard\\1.2.0\\ude.netstandard.1.2.0.nupkg.sha512"
+  ],
+  "logs": []
+}

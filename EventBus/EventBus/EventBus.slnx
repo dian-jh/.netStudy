@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="EventBus/EventBus.csproj" />
+  <Project Path="EventBusRabbitMQ/EventBusRabbitMQ.csproj" />
+  <Project Path="Publish/Publish.csproj" />
+  <Project Path="Subscribe_1/Subscribe_1.csproj" />
+</Solution>

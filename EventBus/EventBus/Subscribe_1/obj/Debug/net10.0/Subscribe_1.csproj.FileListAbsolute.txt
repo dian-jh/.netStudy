@@ -1,0 +1,5 @@
+E:\C#+\LearningRecord\EventBus\EventBus\Subscribe_1\obj\Debug\net10.0\Subscribe_1.csproj.AssemblyReference.cache
+E:\C#+\LearningRecord\EventBus\EventBus\Subscribe_1\obj\Debug\net10.0\Subscribe_1.GeneratedMSBuildEditorConfig.editorconfig
+E:\C#+\LearningRecord\EventBus\EventBus\Subscribe_1\obj\Debug\net10.0\Subscribe_1.AssemblyInfoInputs.cache
+E:\C#+\LearningRecord\EventBus\EventBus\Subscribe_1\obj\Debug\net10.0\Subscribe_1.AssemblyInfo.cs
+E:\C#+\LearningRecord\EventBus\EventBus\Subscribe_1\obj\Debug\net10.0\Subscribe_1.csproj.CoreCompileInputs.cache

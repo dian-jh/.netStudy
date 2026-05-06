@@ -1,0 +1,202 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\C#\u002B\\LearningRecord\\.NETCoreStudy\\05\\ASP.NETCore\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{20CB0C43-4862-4982-B8B0-6EB4FDB4FDCA}|ReceiveLogs\\ReceiveLogs.csproj|e:\\c#\u002B\\learningrecord\\.netcorestudy\\05\\asp.netcore\\receivelogs\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20CB0C43-4862-4982-B8B0-6EB4FDB4FDCA}|ReceiveLogs\\ReceiveLogs.csproj|solutionrelative:receivelogs\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D314CFF6-AB5A-41C6-A010-308DBDEB34D5}|EmitLog\\EmitLog.csproj|e:\\c#\u002B\\learningrecord\\.netcorestudy\\05\\asp.netcore\\emitlog\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D314CFF6-AB5A-41C6-A010-308DBDEB34D5}|EmitLog\\EmitLog.csproj|solutionrelative:emitlog\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D314CFF6-AB5A-41C6-A010-308DBDEB34D5}|EmitLog\\EmitLog.csproj|e:\\c#\u002B\\learningrecord\\.netcorestudy\\05\\asp.netcore\\emitlog\\emitlog.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D314CFF6-AB5A-41C6-A010-308DBDEB34D5}|EmitLog\\EmitLog.csproj|solutionrelative:emitlog\\emitlog.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{290533A0-E91E-4602-96D8-FCCC123BDFBD}|ConsumerTest2\\ConsumerTest2.csproj|e:\\c#\u002B\\learningrecord\\.netcorestudy\\05\\asp.netcore\\consumertest2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{290533A0-E91E-4602-96D8-FCCC123BDFBD}|ConsumerTest2\\ConsumerTest2.csproj|solutionrelative:consumertest2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A933D6E-9FFA-45E2-B48E-B9E4F3286C3E}|SenderTest2\\SenderTest2.csproj|e:\\c#\u002B\\learningrecord\\.netcorestudy\\05\\asp.netcore\\sendertest2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A933D6E-9FFA-45E2-B48E-B9E4F3286C3E}|SenderTest2\\SenderTest2.csproj|solutionrelative:sendertest2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{290533A0-E91E-4602-96D8-FCCC123BDFBD}|ConsumerTest2\\ConsumerTest2.csproj|e:\\c#\u002B\\learningrecord\\.netcorestudy\\05\\asp.netcore\\consumertest2\\consumertest2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{290533A0-E91E-4602-96D8-FCCC123BDFBD}|ConsumerTest2\\ConsumerTest2.csproj|solutionrelative:consumertest2\\consumertest2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3CE6EE2-EF54-4422-8801-07FD4F72D390}|ConsumerTest1\\ConsumerTest1.csproj|e:\\c#\u002B\\learningrecord\\.netcorestudy\\05\\asp.netcore\\consumertest1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3CE6EE2-EF54-4422-8801-07FD4F72D390}|ConsumerTest1\\ConsumerTest1.csproj|solutionrelative:consumertest1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D46AB0A4-0DD0-4345-A62E-EF223F74AAFF}|SenderTest1\\SenderTest1.csproj|e:\\c#\u002B\\learningrecord\\.netcorestudy\\05\\asp.netcore\\sendertest1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D46AB0A4-0DD0-4345-A62E-EF223F74AAFF}|SenderTest1\\SenderTest1.csproj|solutionrelative:sendertest1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D46AB0A4-0DD0-4345-A62E-EF223F74AAFF}|SenderTest1\\SenderTest1.csproj|e:\\c#\u002B\\learningrecord\\.netcorestudy\\05\\asp.netcore\\sendertest1\\sender1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D46AB0A4-0DD0-4345-A62E-EF223F74AAFF}|SenderTest1\\SenderTest1.csproj|solutionrelative:sendertest1\\sender1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D46AB0A4-0DD0-4345-A62E-EF223F74AAFF}|SenderTest1\\SenderTest1.csproj|e:\\c#\u002B\\learningrecord\\.netcorestudy\\05\\asp.netcore\\sendertest1\\sendertest1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D46AB0A4-0DD0-4345-A62E-EF223F74AAFF}|SenderTest1\\SenderTest1.csproj|solutionrelative:sendertest1\\sendertest1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A933D6E-9FFA-45E2-B48E-B9E4F3286C3E}|SenderTest2\\SenderTest2.csproj|e:\\c#\u002B\\learningrecord\\.netcorestudy\\05\\asp.netcore\\sendertest2\\sendertest2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6A933D6E-9FFA-45E2-B48E-B9E4F3286C3E}|SenderTest2\\SenderTest2.csproj|solutionrelative:sendertest2\\sendertest2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 399,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmitLog",
+              "DocumentMoniker": "E:\\C#\u002B\\LearningRecord\\.NETCoreStudy\\05\\ASP.NETCore\\EmitLog\\EmitLog.csproj",
+              "RelativeDocumentMoniker": "EmitLog\\EmitLog.csproj",
+              "ToolTip": "E:\\C#\u002B\\LearningRecord\\.NETCoreStudy\\05\\ASP.NETCore\\EmitLog\\EmitLog.csproj",
+              "RelativeToolTip": "EmitLog\\EmitLog.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-24T08:48:22.439Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\C#\u002B\\LearningRecord\\.NETCoreStudy\\05\\ASP.NETCore\\ReceiveLogs\\Program.cs",
+              "RelativeDocumentMoniker": "ReceiveLogs\\Program.cs",
+              "ToolTip": "E:\\C#\u002B\\LearningRecord\\.NETCoreStudy\\05\\ASP.NETCore\\ReceiveLogs\\Program.cs",
+              "RelativeToolTip": "ReceiveLogs\\Program.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T14:50:27.177Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\C#\u002B\\LearningRecord\\.NETCoreStudy\\05\\ASP.NETCore\\EmitLog\\Program.cs",
+              "RelativeDocumentMoniker": "EmitLog\\Program.cs",
+              "ToolTip": "E:\\C#\u002B\\LearningRecord\\.NETCoreStudy\\05\\ASP.NETCore\\EmitLog\\Program.cs",
+              "RelativeToolTip": "EmitLog\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T14:41:26.505Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ConsumerTest2.csproj",
+              "DocumentMoniker": "E:\\C#\u002B\\LearningRecord\\.NETCoreStudy\\05\\ASP.NETCore\\ConsumerTest2\\ConsumerTest2.csproj",
+              "RelativeDocumentMoniker": "ConsumerTest2\\ConsumerTest2.csproj",
+              "ToolTip": "E:\\C#\u002B\\LearningRecord\\.NETCoreStudy\\05\\ASP.NETCore\\ConsumerTest2\\ConsumerTest2.csproj",
+              "RelativeToolTip": "ConsumerTest2\\ConsumerTest2.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-14T14:01:56.13Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SenderTest2.csproj",
+              "DocumentMoniker": "E:\\C#\u002B\\LearningRecord\\.NETCoreStudy\\05\\ASP.NETCore\\SenderTest2\\SenderTest2.csproj",
+              "RelativeDocumentMoniker": "SenderTest2\\SenderTest2.csproj",
+              "ToolTip": "E:\\C#\u002B\\LearningRecord\\.NETCoreStudy\\05\\ASP.NETCore\\SenderTest2\\SenderTest2.csproj",
+              "RelativeToolTip": "SenderTest2\\SenderTest2.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-14T13:45:19.995Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SenderTest1.csproj",
+              "DocumentMoniker": "E:\\C#\u002B\\LearningRecord\\.NETCoreStudy\\05\\ASP.NETCore\\SenderTest1\\SenderTest1.csproj",
+              "RelativeDocumentMoniker": "SenderTest1\\SenderTest1.csproj",
+              "ToolTip": "E:\\C#\u002B\\LearningRecord\\.NETCoreStudy\\05\\ASP.NETCore\\SenderTest1\\SenderTest1.csproj",
+              "RelativeToolTip": "SenderTest1\\SenderTest1.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-14T13:36:16.378Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "sender1.cs",
+              "DocumentMoniker": "E:\\C#\u002B\\LearningRecord\\.NETCoreStudy\\05\\ASP.NETCore\\SenderTest1\\sender1.cs",
+              "RelativeDocumentMoniker": "SenderTest1\\sender1.cs",
+              "ToolTip": "E:\\C#\u002B\\LearningRecord\\.NETCoreStudy\\05\\ASP.NETCore\\SenderTest1\\sender1.cs",
+              "RelativeToolTip": "SenderTest1\\sender1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T13:24:59.066Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\C#\u002B\\LearningRecord\\.NETCoreStudy\\05\\ASP.NETCore\\SenderTest1\\Program.cs",
+              "RelativeDocumentMoniker": "SenderTest1\\Program.cs",
+              "ToolTip": "E:\\C#\u002B\\LearningRecord\\.NETCoreStudy\\05\\ASP.NETCore\\SenderTest1\\Program.cs",
+              "RelativeToolTip": "SenderTest1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T13:24:59.92Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\C#\u002B\\LearningRecord\\.NETCoreStudy\\05\\ASP.NETCore\\SenderTest2\\Program.cs",
+              "RelativeDocumentMoniker": "SenderTest2\\Program.cs",
+              "ToolTip": "E:\\C#\u002B\\LearningRecord\\.NETCoreStudy\\05\\ASP.NETCore\\SenderTest2\\Program.cs",
+              "RelativeToolTip": "SenderTest2\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAADwvwoAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T13:44:26.918Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\C#\u002B\\LearningRecord\\.NETCoreStudy\\05\\ASP.NETCore\\ConsumerTest2\\Program.cs",
+              "RelativeDocumentMoniker": "ConsumerTest2\\Program.cs",
+              "ToolTip": "E:\\C#\u002B\\LearningRecord\\.NETCoreStudy\\05\\ASP.NETCore\\ConsumerTest2\\Program.cs",
+              "RelativeToolTip": "ConsumerTest2\\Program.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAA5wBwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T13:44:42.595Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\C#\u002B\\LearningRecord\\.NETCoreStudy\\05\\ASP.NETCore\\ConsumerTest1\\Program.cs",
+              "RelativeDocumentMoniker": "ConsumerTest1\\Program.cs",
+              "ToolTip": "E:\\C#\u002B\\LearningRecord\\.NETCoreStudy\\05\\ASP.NETCore\\ConsumerTest1\\Program.cs",
+              "RelativeToolTip": "ConsumerTest1\\Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA5wBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T06:53:18.529Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

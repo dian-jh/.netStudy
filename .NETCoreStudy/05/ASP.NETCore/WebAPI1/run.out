@@ -1,0 +1,11 @@
+从 E:\C#+\LearningRecord\.NETCoreStudy\Day05\ASP.NETCore\WebAPI1\Properties\launchSettings.json 使用启动设置...
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: https://localhost:7243
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://localhost:5030
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Development
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: E:\C#+\LearningRecord\.NETCoreStudy\Day05\ASP.NETCore\WebAPI1

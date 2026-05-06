@@ -1,0 +1,12 @@
+E:\C#+\LearningRecord\Aspire\AspireApp\AspireApp.ServiceDefaults\bin\Debug\net10.0\AspireApp.ServiceDefaults.deps.json
+E:\C#+\LearningRecord\Aspire\AspireApp\AspireApp.ServiceDefaults\bin\Debug\net10.0\AspireApp.ServiceDefaults.dll
+E:\C#+\LearningRecord\Aspire\AspireApp\AspireApp.ServiceDefaults\bin\Debug\net10.0\AspireApp.ServiceDefaults.pdb
+E:\C#+\LearningRecord\Aspire\AspireApp\AspireApp.ServiceDefaults\obj\Debug\net10.0\AspireApp.ServiceDefaults.csproj.AssemblyReference.cache
+E:\C#+\LearningRecord\Aspire\AspireApp\AspireApp.ServiceDefaults\obj\Debug\net10.0\AspireApp.ServiceDefaults.GeneratedMSBuildEditorConfig.editorconfig
+E:\C#+\LearningRecord\Aspire\AspireApp\AspireApp.ServiceDefaults\obj\Debug\net10.0\AspireApp.ServiceDefaults.AssemblyInfoInputs.cache
+E:\C#+\LearningRecord\Aspire\AspireApp\AspireApp.ServiceDefaults\obj\Debug\net10.0\AspireApp.ServiceDefaults.AssemblyInfo.cs
+E:\C#+\LearningRecord\Aspire\AspireApp\AspireApp.ServiceDefaults\obj\Debug\net10.0\AspireApp.ServiceDefaults.csproj.CoreCompileInputs.cache
+E:\C#+\LearningRecord\Aspire\AspireApp\AspireApp.ServiceDefaults\obj\Debug\net10.0\AspireApp.ServiceDefaults.dll
+E:\C#+\LearningRecord\Aspire\AspireApp\AspireApp.ServiceDefaults\obj\Debug\net10.0\refint\AspireApp.ServiceDefaults.dll
+E:\C#+\LearningRecord\Aspire\AspireApp\AspireApp.ServiceDefaults\obj\Debug\net10.0\AspireApp.ServiceDefaults.pdb
+E:\C#+\LearningRecord\Aspire\AspireApp\AspireApp.ServiceDefaults\obj\Debug\net10.0\ref\AspireApp.ServiceDefaults.dll

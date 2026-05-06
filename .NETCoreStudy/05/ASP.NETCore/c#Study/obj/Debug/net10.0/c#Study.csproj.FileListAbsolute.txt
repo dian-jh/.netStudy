@@ -1,0 +1,14 @@
+E:\C#+\LearningRecord\.NETCoreStudy\Day05\ASP.NETCore\c#Study\bin\Debug\net10.0\c#Study.exe
+E:\C#+\LearningRecord\.NETCoreStudy\Day05\ASP.NETCore\c#Study\bin\Debug\net10.0\c#Study.deps.json
+E:\C#+\LearningRecord\.NETCoreStudy\Day05\ASP.NETCore\c#Study\bin\Debug\net10.0\c#Study.runtimeconfig.json
+E:\C#+\LearningRecord\.NETCoreStudy\Day05\ASP.NETCore\c#Study\bin\Debug\net10.0\c#Study.dll
+E:\C#+\LearningRecord\.NETCoreStudy\Day05\ASP.NETCore\c#Study\bin\Debug\net10.0\c#Study.pdb
+E:\C#+\LearningRecord\.NETCoreStudy\Day05\ASP.NETCore\c#Study\obj\Debug\net10.0\c#Study.GeneratedMSBuildEditorConfig.editorconfig
+E:\C#+\LearningRecord\.NETCoreStudy\Day05\ASP.NETCore\c#Study\obj\Debug\net10.0\c#Study.AssemblyInfoInputs.cache
+E:\C#+\LearningRecord\.NETCoreStudy\Day05\ASP.NETCore\c#Study\obj\Debug\net10.0\c#Study.AssemblyInfo.cs
+E:\C#+\LearningRecord\.NETCoreStudy\Day05\ASP.NETCore\c#Study\obj\Debug\net10.0\c#Study.csproj.CoreCompileInputs.cache
+E:\C#+\LearningRecord\.NETCoreStudy\Day05\ASP.NETCore\c#Study\obj\Debug\net10.0\c#Study.dll
+E:\C#+\LearningRecord\.NETCoreStudy\Day05\ASP.NETCore\c#Study\obj\Debug\net10.0\refint\c#Study.dll
+E:\C#+\LearningRecord\.NETCoreStudy\Day05\ASP.NETCore\c#Study\obj\Debug\net10.0\c#Study.pdb
+E:\C#+\LearningRecord\.NETCoreStudy\Day05\ASP.NETCore\c#Study\obj\Debug\net10.0\c#Study.genruntimeconfig.cache
+E:\C#+\LearningRecord\.NETCoreStudy\Day05\ASP.NETCore\c#Study\obj\Debug\net10.0\ref\c#Study.dll

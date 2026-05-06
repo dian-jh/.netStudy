@@ -1,0 +1,12 @@
+E:\C#+\LearningRecord\EventBus\EventBus\EventBus\obj\Debug\net10.0\EventBus.csproj.AssemblyReference.cache
+E:\C#+\LearningRecord\EventBus\EventBus\EventBus\obj\Debug\net10.0\EventBus.GeneratedMSBuildEditorConfig.editorconfig
+E:\C#+\LearningRecord\EventBus\EventBus\EventBus\obj\Debug\net10.0\EventBus.AssemblyInfoInputs.cache
+E:\C#+\LearningRecord\EventBus\EventBus\EventBus\obj\Debug\net10.0\EventBus.AssemblyInfo.cs
+E:\C#+\LearningRecord\EventBus\EventBus\EventBus\obj\Debug\net10.0\EventBus.csproj.CoreCompileInputs.cache
+E:\C#+\LearningRecord\EventBus\EventBus\EventBus\bin\Debug\net10.0\EventBus.deps.json
+E:\C#+\LearningRecord\EventBus\EventBus\EventBus\bin\Debug\net10.0\EventBus.dll
+E:\C#+\LearningRecord\EventBus\EventBus\EventBus\bin\Debug\net10.0\EventBus.pdb
+E:\C#+\LearningRecord\EventBus\EventBus\EventBus\obj\Debug\net10.0\EventBus.dll
+E:\C#+\LearningRecord\EventBus\EventBus\EventBus\obj\Debug\net10.0\refint\EventBus.dll
+E:\C#+\LearningRecord\EventBus\EventBus\EventBus\obj\Debug\net10.0\EventBus.pdb
+E:\C#+\LearningRecord\EventBus\EventBus\EventBus\obj\Debug\net10.0\ref\EventBus.dll
